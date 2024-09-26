@@ -1,0 +1,3 @@
+Dung Beetle
+
+[[Category:NPC]]

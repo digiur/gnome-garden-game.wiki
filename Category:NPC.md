@@ -1,1 +1,2 @@
 NPCs
+[[Captain Snail]]

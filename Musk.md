@@ -1,0 +1,1 @@
+Amanita mushrooman who guards the Goblin Market.

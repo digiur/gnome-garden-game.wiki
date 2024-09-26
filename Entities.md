@@ -1,6 +1,6 @@
 [NPCs](https://github.com/digiur/gnome-garden-game/wiki/Category:NPC)
 
-Towers
+[Towers](https://github.com/digiur/gnome-garden-game/wiki/Category:Tower)
 
 Plants
 

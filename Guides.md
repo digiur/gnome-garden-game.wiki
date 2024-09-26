@@ -1,1 +1,1 @@
-https://github.com/digiur/gnome-garden-game/wiki/Debug-menu-%E2%80%90-Add-Scene
+[Add Scene](https://github.com/digiur/gnome-garden-game/wiki/Debug-menu-%E2%80%90-Add-Scene)

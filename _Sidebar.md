@@ -1,1 +1,1 @@
-[[NPCs,Category:NPC]]
+[[Category:NPC|NPCs]]
